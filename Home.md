@@ -1,6 +1,6 @@
 Welcome to the screensaver wiki!
 
-I got bored and made a screensaver.  It's a WPF, C# project in Visual Studio 2015 CE.  This is a beta, while most functionality is in and working, some things are not where I want them.  Here is a list of things to fix/add.
+I got bored and made a Paranoia RPG themed screensaver.  It's a WPF, C# project in Visual Studio 2015 CE.  This is a beta, while most functionality is in and working, some things are not where I want them.  Here is a list of things to fix/add.
 
 1. The preview doesn't work.
 2. It is not well tested.  I only have a Win7 64bit test system.  While I can install it in C:\Windows\SysWOW64, it will not work in C:\Windows\System32.
