@@ -18,3 +18,27 @@ Open the Control Panel and click the "Appearance and Personalization" section.  
 Click the "Settings" button to change configuration options.  
 
 Click "Apply" and/or "OK" to close the "Screen Saver Settings" window.
+
+## Configuration
+After giving your security clearance to The Computer, the Configuration window will be displayed.
+![Config Window](http://www.unicornbacon.com/leezard/archive/config.png)
+### Display options
+Enable CRT scanline animation.  Toggles the "Retro look" used to make scan lines like the old CRT monitors had.
+
+Eye Size %.  Scale the size of the eye by +-50%.
+
+### Path options
+Stationary - The remains centered but still dilates at times. 
+
+Random - Moves around the screen at varying rates.
+
+Scripted - Follows a scripted path.
+
+Custom - *Disabled* A placeholder for a future enhancement.  
+
+### Voice options
+Enable the Computer's voice.  Toggles speaking functionality.
+
+Use default voice.  *Disabled* A placeholder for a future enhancement.  
+
+Frequency.  Ranging from 30 to 300 seconds.  If voice is enabled, this is the minimum amount of silence time before the Computer speaks again.
