@@ -10,4 +10,4 @@ I got bored and made a Paranoia RPG themed screensaver that talks.  It's a WPF, 
 6. Add more sayings.
 7. A marque style display of the sayings as large, green text.  Well, the large and green parts are just what I'm thinking of at the moment.
 
-That's about it.  If you want to install it or play with the code, grab a copy and have fun.
+That's about it.  If you want to install it or play with the code, grab a copy and have fun.  Download at your own risk.  Provided as is, no warranty.
