@@ -43,4 +43,4 @@ Use default voice.  *Disabled* A placeholder for a future enhancement.
 
 Frequency.  Ranging from 30 to 300 seconds.  If voice is enabled, this is the minimum amount of silence time before the Computer speaks again.
 
-Just closing the Configuration window will save the settings you have selected.
+_**Just closing the Configuration window will save the settings you have selected.**_
