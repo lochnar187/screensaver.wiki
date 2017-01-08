@@ -1,5 +1,11 @@
 Any updates to this code will not be at any regular interval.  At the moment, I'm just doing this for fun and as free time allows.
 
+# Update #2 (Jan 7, 2017)
+* Fixed bug that caused animation to randomly stop.
+* Adjusted the valid path of random eye movement.
+* Added /d command line switch.  Display debugging information.
+
+
 # Update #1 (Jan 6, 2017)
 * Minor fixes to existing code.
 * Config window is now centered.
