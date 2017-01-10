@@ -1,5 +1,9 @@
 Any updates to this code will not be at any regular interval.  At the moment, I'm just doing this for fun and as free time allows.
 
+Update #3 (Jan 9, 2017)
+* Added more sayings, now over 40.
+* Adjusted duration of starting scale, it looks cooler now.
+
 # Update #2 (Jan 7, 2017)
 * Fixed bug that caused animation to randomly stop.
 * Adjusted the valid path of random eye movement.
