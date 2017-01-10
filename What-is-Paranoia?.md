@@ -1,0 +1,3 @@
+Paranoia, in this context, is a pen & paper role playing game (RPG).  Often described by saying, "Imagine a world designed by Kafka, Stalin, Orwell, Huxley, Sartre and the Marx Brothers..."  So it's dark dystopian satire.  Very dark. The setting, called Alpha Complex, is an enclosed underground facility where people live under the rule of a, more than half insane, computer/AI.  If you want to know more, start with the [wiki](https://en.wikipedia.org/wiki/Paranoia_(role-playing_game)).  
+
+I was exposed to it in the mid-80's and have loved it since.  So, this is really a bit of fan art.  Something one can enjoy alone or running in the background of your own Paranoia gaming sessions.
