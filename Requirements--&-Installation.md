@@ -13,7 +13,7 @@ Copy the downloaded file to your SysWOW64 folder.  Commonly, the full path is C:
 **32 bit** In theory, it should also work on a 32 bit OS using .NET 4.5.2 or better.  This has not been confirmed as I don't have access to a 32 bit computer to test it on.
 Copy the downloaded file to your System32 folder.  Commonly, the full path is C:\Windows\System32 but it may be different if it was installed in a non-standard location.
 
-Open the Control Panel and click the "Appearance and Personalization" section.  Select "Change screen saver".  This should open the "Screen Saver Settings" window.  The Screen saver drop box should now have Paranoia listed as one of the options.  Select it.
+After copying the file to your system folder.  Open the Control Panel and click the "Appearance and Personalization" section.  Select "Change screen saver".  This should open the "Screen Saver Settings" window.  The Screen saver drop box should now have Paranoia listed as one of the options.  Select it.
 
 Click the "Settings" button to change configuration options.  
 
@@ -28,7 +28,7 @@ Enable CRT scanline animation.  Toggles the "Retro look" used to make scan lines
 Eye Size %.  Scale the size of the eye by +-50%.
 
 ### Path options
-Stationary - The remains centered but still dilates at times. 
+Stationary - The eye remains centered but still dilates at times. 
 
 Random - Moves around the screen at varying rates.
 
