@@ -1,5 +1,10 @@
 Any updates to this code will not be at any regular interval.  At the moment, I'm just doing this for fun and as free time allows.
 
+# Update #4 (Feb 5, 2017)
+* Added more sayings, now over 50.
+* Added a blink animation.
+* Reworked some of the code in prep of adding custom path feature.
+
 # Update #3 (Jan 9, 2017)
 * Added more sayings, now over 40.
 * Adjusted duration of starting scale, it looks cooler now.
