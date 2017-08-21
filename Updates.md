@@ -1,5 +1,10 @@
 Any updates to this code will not be at any regular interval.  At the moment, I'm just doing this for fun and as free time allows.
 
+# Update #5 (Aug 20, 2017)
+* Corrected some typo's in the sayings.
+* Changed config window so it renders better under Windows 10.
+* Minor updates.  Now works with Windows 10 and VS2017.
+
 # Update #4 (Feb 5, 2017)
 * Added more sayings, now over 50.
 * Added a blink animation.
